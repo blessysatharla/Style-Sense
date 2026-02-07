@@ -1,0 +1,8 @@
+flask
+python-dotenv
+opencv-python
+pillow
+numpy
+groq
+mysql-connector-python
+
